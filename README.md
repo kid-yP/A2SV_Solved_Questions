@@ -20,5 +20,3 @@ Share solutions with peers and learners.
 
 Provide references for common problem-solving patterns.
 
-Kidus Yosef
-
